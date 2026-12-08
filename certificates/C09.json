@@ -1,0 +1,101 @@
+{
+  "id": "C09",
+  "rows": [
+    {
+      "n": 2,
+      "r1": "1.267949",
+      "strict_below_2": true
+    },
+    {
+      "n": 3,
+      "r1": "0.935822",
+      "strict_below_2": true
+    },
+    {
+      "n": 4,
+      "r1": "0.743292",
+      "strict_below_2": true
+    },
+    {
+      "n": 5,
+      "r1": "0.617031",
+      "strict_below_2": true
+    },
+    {
+      "n": 6,
+      "r1": "0.527668",
+      "strict_below_2": true
+    },
+    {
+      "n": 7,
+      "r1": "0.461024",
+      "strict_below_2": true
+    },
+    {
+      "n": 8,
+      "r1": "0.409384",
+      "strict_below_2": true
+    },
+    {
+      "n": 9,
+      "r1": "0.368178",
+      "strict_below_2": true
+    },
+    {
+      "n": 10,
+      "r1": "0.334529",
+      "strict_below_2": true
+    },
+    {
+      "n": 11,
+      "r1": "0.306527",
+      "strict_below_2": true
+    },
+    {
+      "n": 12,
+      "r1": "0.282858",
+      "strict_below_2": true
+    },
+    {
+      "n": 13,
+      "r1": "0.262588",
+      "strict_below_2": true
+    },
+    {
+      "n": 14,
+      "r1": "0.245033",
+      "strict_below_2": true
+    },
+    {
+      "n": 15,
+      "r1": "0.229681",
+      "strict_below_2": true
+    },
+    {
+      "n": 16,
+      "r1": "0.216140",
+      "strict_below_2": true
+    },
+    {
+      "n": 17,
+      "r1": "0.204109",
+      "strict_below_2": true
+    },
+    {
+      "n": 18,
+      "r1": "0.193348",
+      "strict_below_2": true
+    },
+    {
+      "n": 19,
+      "r1": "0.183665",
+      "strict_below_2": true
+    },
+    {
+      "n": 20,
+      "r1": "0.174907",
+      "strict_below_2": true
+    }
+  ],
+  "title": "Universal First-Root Enclosure sqrt(12/(n(n+2))) < r_1 < 2 for All n>=2"
+}

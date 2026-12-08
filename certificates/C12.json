@@ -1,0 +1,41 @@
+{
+  "id": "C12",
+  "rows": [
+    {
+      "n": 1,
+      "sum_w_contains_1": true,
+      "sum_wr_contains_2": true
+    },
+    {
+      "n": 2,
+      "sum_w_contains_1": true,
+      "sum_wr_contains_2": true
+    },
+    {
+      "n": 3,
+      "sum_w_contains_1": true,
+      "sum_wr_contains_2": true
+    },
+    {
+      "n": 4,
+      "sum_w_contains_1": true,
+      "sum_wr_contains_2": true
+    },
+    {
+      "n": 5,
+      "sum_w_contains_1": true,
+      "sum_wr_contains_2": true
+    },
+    {
+      "n": 6,
+      "sum_w_contains_1": true,
+      "sum_wr_contains_2": true
+    },
+    {
+      "n": 7,
+      "sum_w_contains_1": true,
+      "sum_wr_contains_2": true
+    }
+  ],
+  "title": "Gauss-Laguerre Moments sum(w_i)=1 & sum(w_i r_i)=2 via (L_n^(1)'(r_i))^2 (n=1..7)"
+}

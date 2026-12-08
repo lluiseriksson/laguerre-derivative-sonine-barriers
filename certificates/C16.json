@@ -1,0 +1,16 @@
+{
+  "harmonic_mean_roots": 2,
+  "id": "C16",
+  "max_degree_certified": 20,
+  "open_step_resolved": "mo-109906.R1.H3",
+  "phi_threshold": "3/2",
+  "sharp_constant_k_sq": "1/8",
+  "sharp_saturation_pair": {
+    "dL": -1,
+    "n": 1,
+    "r": 2
+  },
+  "target": "mo-109906",
+  "theta_threshold": 2,
+  "title": "mo-109906 Laguerre L_n^(1) Sonine-Polya & Liouville Master Registry"
+}

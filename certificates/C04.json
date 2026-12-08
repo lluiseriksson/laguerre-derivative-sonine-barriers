@@ -1,0 +1,63 @@
+{
+  "id": "C04",
+  "pairs_certified": 135,
+  "sample_rows": [
+    {
+      "dL_sq_first_ge3": "3.000000",
+      "dL_sq_last_ge3_log10_approx": 1,
+      "first_r_ge3": "4.732051",
+      "n": 2,
+      "roots_ge_3": 1
+    },
+    {
+      "dL_sq_first_ge3": "3.093274",
+      "dL_sq_last_ge3_log10_approx": 2,
+      "first_r_ge3": "3.305407",
+      "n": 3,
+      "roots_ge_3": 2
+    },
+    {
+      "dL_sq_first_ge3": "11.761215",
+      "dL_sq_last_ge3_log10_approx": 3,
+      "first_r_ge3": "5.731179",
+      "n": 4,
+      "roots_ge_3": 2
+    },
+    {
+      "dL_sq_first_ge3": "9.234466",
+      "dL_sq_last_ge3_log10_approx": 4,
+      "first_r_ge3": "4.610833",
+      "n": 5,
+      "roots_ge_3": 3
+    },
+    {
+      "dL_sq_first_ge3": "8.894820",
+      "dL_sq_last_ge3_log10_approx": 6,
+      "first_r_ge3": "3.876642",
+      "n": 6,
+      "roots_ge_3": 4
+    },
+    {
+      "dL_sq_first_ge3": "9.428631",
+      "dL_sq_last_ge3_log10_approx": 7,
+      "first_r_ge3": "3.352051",
+      "n": 7,
+      "roots_ge_3": 5
+    },
+    {
+      "dL_sq_first_ge3": "23.113764",
+      "dL_sq_last_ge3_log10_approx": 8,
+      "first_r_ge3": "5.181943",
+      "n": 8,
+      "roots_ge_3": 5
+    },
+    {
+      "dL_sq_first_ge3": "20.871625",
+      "dL_sq_last_ge3_log10_approx": 10,
+      "first_r_ge3": "4.616883",
+      "n": 9,
+      "roots_ge_3": 6
+    }
+  ],
+  "title": "Rigorous mo-109906.R1.H4 Derivative Growth Certification on [3, inf) (n=2..20)"
+}

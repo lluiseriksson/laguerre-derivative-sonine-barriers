@@ -1,0 +1,126 @@
+{
+  "id": "C06",
+  "rows": [
+    {
+      "argmin_root_idx": 0,
+      "argmin_x": "2.000000",
+      "dL_sq": "1.000000",
+      "n": 1
+    },
+    {
+      "argmin_root_idx": 1,
+      "argmin_x": "4.732051",
+      "dL_sq": "3.000000",
+      "n": 2
+    },
+    {
+      "argmin_root_idx": 1,
+      "argmin_x": "3.305407",
+      "dL_sq": "3.093274",
+      "n": 3
+    },
+    {
+      "argmin_root_idx": 1,
+      "argmin_x": "2.571635",
+      "dL_sq": "4.070651",
+      "n": 4
+    },
+    {
+      "argmin_root_idx": 1,
+      "argmin_x": "2.112966",
+      "dL_sq": "5.653433",
+      "n": 5
+    },
+    {
+      "argmin_root_idx": 1,
+      "argmin_x": "1.796300",
+      "dL_sq": "7.889889",
+      "n": 6
+    },
+    {
+      "argmin_root_idx": 2,
+      "argmin_x": "3.352051",
+      "dL_sq": "9.428631",
+      "n": 7
+    },
+    {
+      "argmin_root_idx": 2,
+      "argmin_x": "2.956255",
+      "dL_sq": "10.498048",
+      "n": 8
+    },
+    {
+      "argmin_root_idx": 2,
+      "argmin_x": "2.646034",
+      "dL_sq": "11.998258",
+      "n": 9
+    },
+    {
+      "argmin_root_idx": 2,
+      "argmin_x": "2.395870",
+      "dL_sq": "13.902420",
+      "n": 10
+    },
+    {
+      "argmin_root_idx": 2,
+      "argmin_x": "2.189612",
+      "dL_sq": "16.216333",
+      "n": 11
+    },
+    {
+      "argmin_root_idx": 2,
+      "argmin_x": "2.016492",
+      "dL_sq": "18.962057",
+      "n": 12
+    },
+    {
+      "argmin_root_idx": 3,
+      "argmin_x": "3.232419",
+      "dL_sq": "21.788642",
+      "n": 13
+    },
+    {
+      "argmin_root_idx": 3,
+      "argmin_x": "3.009132",
+      "dL_sq": "23.208883",
+      "n": 14
+    },
+    {
+      "argmin_root_idx": 3,
+      "argmin_x": "2.815145",
+      "dL_sq": "24.957701",
+      "n": 15
+    },
+    {
+      "argmin_root_idx": 3,
+      "argmin_x": "2.644971",
+      "dL_sq": "27.017435",
+      "n": 16
+    },
+    {
+      "argmin_root_idx": 3,
+      "argmin_x": "2.494431",
+      "dL_sq": "29.382054",
+      "n": 17
+    },
+    {
+      "argmin_root_idx": 3,
+      "argmin_x": "2.360278",
+      "dL_sq": "32.052945",
+      "n": 18
+    },
+    {
+      "argmin_root_idx": 3,
+      "argmin_x": "2.239949",
+      "dL_sq": "35.036479",
+      "n": 19
+    },
+    {
+      "argmin_root_idx": 3,
+      "argmin_x": "2.131396",
+      "dL_sq": "38.342539",
+      "n": 20
+    }
+  ],
+  "title": "Localization of Minimum |L_n^(1)'(r)| Inside Turning Window (1.75, 3.40) for n>=3"
+}

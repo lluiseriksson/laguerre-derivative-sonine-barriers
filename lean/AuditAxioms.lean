@@ -1,0 +1,34 @@
+import LaguerreSonineBarriers
+import LaguerreSonineCerts
+
+#print axioms LaguerreSonineBarriers.sonine_theta_slope_id
+#print axioms LaguerreSonineBarriers.sonine_theta_cleared_id
+#print axioms LaguerreSonineBarriers.sonine_theta_nonpos_on_0_2
+#print axioms LaguerreSonineBarriers.sq_le_sq_abs_le
+#print axioms LaguerreSonineBarriers.sonine_phi_exact_id
+#print axioms LaguerreSonineBarriers.sonine_phi_nonpos_le_3half
+#print axioms LaguerreSonineBarriers.sonine_phi_nonneg_ge_3half
+#print axioms LaguerreSonineBarriers.liouville_log_deriv_factor
+#print axioms LaguerreSonineBarriers.liouville_pos_on_band
+#print axioms LaguerreSonineBarriers.sum_double_lt_of_all_lt
+#print axioms LaguerreSonineBarriers.not_all_recip_lt_half
+#print axioms LaguerreSonineBarriers.max_root_sum_exceeds_3n
+#print axioms LaguerreSonineBarriers.n1_saturation_constant
+#print axioms LaguerreSonineBarriers.p1_root_and_deriv_at_2
+#print axioms LaguerreSonineBarriers.k_bound_sharp_at_n1
+#print axioms LaguerreSonineCerts.cert01_ode_exact_n1_to_4
+#print axioms LaguerreSonineCerts.cert02_ode_exact_n5_to_8
+#print axioms LaguerreSonineCerts.cert03_deriv_eq_neg_laguerre2
+#print axioms LaguerreSonineCerts.cert04_constant_term_factorial
+#print axioms LaguerreSonineCerts.cert05_vieta_root_sum_exact
+#print axioms LaguerreSonineCerts.cert06_harmonic_mean_two_coeff_law
+#print axioms LaguerreSonineCerts.cert07_second_reciprocal_moment
+#print axioms LaguerreSonineCerts.cert08_n2_root_brackets
+#print axioms LaguerreSonineCerts.cert09_n6_two_roots_in_0_2
+#print axioms LaguerreSonineCerts.cert10_n6_sonine_theta_drop
+#print axioms LaguerreSonineCerts.cert11_n3_two_roots_ge_3
+#print axioms LaguerreSonineCerts.cert12_phi_slope_cutoff_signs
+#print axioms LaguerreSonineCerts.cert13_turan_inequality_grid
+#print axioms LaguerreSonineCerts.cert14_liouville_band_4_to_4n2
+#print axioms LaguerreSonineCerts.cert15_n14_adversarial_near3_jump
+#print axioms LaguerreSonineCerts.cert16_mo109906_summary

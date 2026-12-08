@@ -1,0 +1,76 @@
+{
+  "id": "C07",
+  "rows": [
+    {
+      "n": 2,
+      "roots_ge_1p5": 1,
+      "roots_le_1p5": 1
+    },
+    {
+      "n": 3,
+      "roots_ge_1p5": 2,
+      "roots_le_1p5": 1
+    },
+    {
+      "n": 4,
+      "roots_ge_1p5": 3,
+      "roots_le_1p5": 1
+    },
+    {
+      "n": 5,
+      "roots_ge_1p5": 4,
+      "roots_le_1p5": 1
+    },
+    {
+      "n": 6,
+      "roots_ge_1p5": 5,
+      "roots_le_1p5": 1
+    },
+    {
+      "n": 7,
+      "roots_ge_1p5": 6,
+      "roots_le_1p5": 1
+    },
+    {
+      "n": 8,
+      "roots_ge_1p5": 6,
+      "roots_le_1p5": 2
+    },
+    {
+      "n": 9,
+      "roots_ge_1p5": 7,
+      "roots_le_1p5": 2
+    },
+    {
+      "n": 10,
+      "roots_ge_1p5": 8,
+      "roots_le_1p5": 2
+    },
+    {
+      "n": 11,
+      "roots_ge_1p5": 9,
+      "roots_le_1p5": 2
+    },
+    {
+      "n": 12,
+      "roots_ge_1p5": 10,
+      "roots_le_1p5": 2
+    },
+    {
+      "n": 13,
+      "roots_ge_1p5": 11,
+      "roots_le_1p5": 2
+    },
+    {
+      "n": 14,
+      "roots_ge_1p5": 12,
+      "roots_le_1p5": 2
+    },
+    {
+      "n": 15,
+      "roots_ge_1p5": 13,
+      "roots_le_1p5": 2
+    }
+  ],
+  "title": "Phi(x) = y^2 + (x/n)(y')^2 Cutoff Verification at x = 3/2 (n=2..15)"
+}

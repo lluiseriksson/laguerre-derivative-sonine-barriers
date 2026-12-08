@@ -1,0 +1,166 @@
+{
+  "id": "C02",
+  "summary": [
+    {
+      "count_ge_3": 0,
+      "count_le_2": 1,
+      "count_mid_2_3": 0,
+      "n": 1,
+      "r_max": "2.000000",
+      "r_min": "2.000000"
+    },
+    {
+      "count_ge_3": 1,
+      "count_le_2": 1,
+      "count_mid_2_3": 0,
+      "n": 2,
+      "r_max": "4.732051",
+      "r_min": "1.267949"
+    },
+    {
+      "count_ge_3": 2,
+      "count_le_2": 1,
+      "count_mid_2_3": 0,
+      "n": 3,
+      "r_max": "7.758770",
+      "r_min": "0.935822"
+    },
+    {
+      "count_ge_3": 2,
+      "count_le_2": 1,
+      "count_mid_2_3": 1,
+      "n": 4,
+      "r_max": "10.953894",
+      "r_min": "0.743292"
+    },
+    {
+      "count_ge_3": 3,
+      "count_le_2": 1,
+      "count_mid_2_3": 1,
+      "n": 5,
+      "r_max": "14.260103",
+      "r_min": "0.617031"
+    },
+    {
+      "count_ge_3": 4,
+      "count_le_2": 2,
+      "count_mid_2_3": 0,
+      "n": 6,
+      "r_max": "17.645964",
+      "r_min": "0.527668"
+    },
+    {
+      "count_ge_3": 5,
+      "count_le_2": 2,
+      "count_mid_2_3": 0,
+      "n": 7,
+      "r_max": "21.092177",
+      "r_min": "0.461024"
+    },
+    {
+      "count_ge_3": 5,
+      "count_le_2": 2,
+      "count_mid_2_3": 1,
+      "n": 8,
+      "r_max": "24.585955",
+      "r_min": "0.409384"
+    },
+    {
+      "count_ge_3": 6,
+      "count_le_2": 2,
+      "count_mid_2_3": 1,
+      "n": 9,
+      "r_max": "28.118343",
+      "r_min": "0.368178"
+    },
+    {
+      "count_ge_3": 7,
+      "count_le_2": 2,
+      "count_mid_2_3": 1,
+      "n": 10,
+      "r_max": "31.682801",
+      "r_min": "0.334529"
+    },
+    {
+      "count_ge_3": 8,
+      "count_le_2": 2,
+      "count_mid_2_3": 1,
+      "n": 11,
+      "r_max": "35.274391",
+      "r_min": "0.306527"
+    },
+    {
+      "count_ge_3": 9,
+      "count_le_2": 2,
+      "count_mid_2_3": 1,
+      "n": 12,
+      "r_max": "38.889284",
+      "r_min": "0.282858"
+    },
+    {
+      "count_ge_3": 10,
+      "count_le_2": 3,
+      "count_mid_2_3": 0,
+      "n": 13,
+      "r_max": "42.524448",
+      "r_min": "0.262588"
+    },
+    {
+      "count_ge_3": 11,
+      "count_le_2": 3,
+      "count_mid_2_3": 0,
+      "n": 14,
+      "r_max": "46.177430",
+      "r_min": "0.245033"
+    },
+    {
+      "count_ge_3": 11,
+      "count_le_2": 3,
+      "count_mid_2_3": 1,
+      "n": 15,
+      "r_max": "49.846222",
+      "r_min": "0.229681"
+    },
+    {
+      "count_ge_3": 12,
+      "count_le_2": 3,
+      "count_mid_2_3": 1,
+      "n": 16,
+      "r_max": "53.529151",
+      "r_min": "0.216140"
+    },
+    {
+      "count_ge_3": 13,
+      "count_le_2": 3,
+      "count_mid_2_3": 1,
+      "n": 17,
+      "r_max": "57.224812",
+      "r_min": "0.204109"
+    },
+    {
+      "count_ge_3": 14,
+      "count_le_2": 3,
+      "count_mid_2_3": 1,
+      "n": 18,
+      "r_max": "60.932008",
+      "r_min": "0.193348"
+    },
+    {
+      "count_ge_3": 15,
+      "count_le_2": 3,
+      "count_mid_2_3": 1,
+      "n": 19,
+      "r_max": "64.649712",
+      "r_min": "0.183665"
+    },
+    {
+      "count_ge_3": 16,
+      "count_le_2": 3,
+      "count_mid_2_3": 1,
+      "n": 20,
+      "r_max": "68.377038",
+      "r_min": "0.174907"
+    }
+  ],
+  "title": "Exact Dyadic Interlacing Root Isolation Across n=1..20"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "C13",
+  "rows": [
+    {
+      "max_d2_approx_int": 346,
+      "max_to_min_factor": 85,
+      "min_d2": "4.0707",
+      "n": 4
+    },
+    {
+      "max_d2_approx_int": 77532767,
+      "max_to_min_factor": 7385445,
+      "min_d2": "10.4980",
+      "n": 8
+    },
+    {
+      "max_d2_approx_int": 62161659772517,
+      "max_to_min_factor": 3278212964909,
+      "min_d2": "18.9621",
+      "n": 12
+    },
+    {
+      "max_d2_approx_int": 87634632377058428874,
+      "max_to_min_factor": 3243632541577413036,
+      "min_d2": "27.0174",
+      "n": 16
+    },
+    {
+      "max_d2_approx_int": 171273344304684050629571214,
+      "max_to_min_factor": 4466927547228163336580074,
+      "min_d2": "38.3425",
+      "n": 20
+    }
+  ],
+  "title": "Dynamic Range Across Spectrum: Minimal Window (2,3) vs Rightmost Root"
+}

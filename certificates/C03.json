@@ -1,0 +1,127 @@
+{
+  "id": "C03",
+  "multi_root_n": [
+    {
+      "dL_sq_first": "47.779245",
+      "dL_sq_last_le2": "7.889889",
+      "first_r": "0.527668",
+      "last_r_le2": "1.796300",
+      "n": 6,
+      "roots_le_2": 2
+    },
+    {
+      "dL_sq_first": "76.710233",
+      "dL_sq_last_le2": "10.892800",
+      "first_r": "0.461024",
+      "last_r_le2": "1.563586",
+      "n": 7,
+      "roots_le_2": 2
+    },
+    {
+      "dL_sq_first": "117.166629",
+      "dL_sq_last_le2": "14.803154",
+      "first_r": "0.409384",
+      "last_r_le2": "1.384963",
+      "n": 8,
+      "roots_le_2": 2
+    },
+    {
+      "dL_sq_first": "171.869793",
+      "dL_sq_last_le2": "19.781310",
+      "first_r": "0.368178",
+      "last_r_le2": "1.243358",
+      "n": 9,
+      "roots_le_2": 2
+    },
+    {
+      "dL_sq_first": "243.830076",
+      "dL_sq_last_le2": "26.004135",
+      "first_r": "0.334529",
+      "last_r_le2": "1.128253",
+      "n": 10,
+      "roots_le_2": 2
+    },
+    {
+      "dL_sq_first": "336.346814",
+      "dL_sq_last_le2": "33.663866",
+      "first_r": "0.306527",
+      "last_r_le2": "1.032797",
+      "n": 11,
+      "roots_le_2": 2
+    },
+    {
+      "dL_sq_first": "453.008322",
+      "dL_sq_last_le2": "42.967609",
+      "first_r": "0.282858",
+      "last_r_le2": "0.952326",
+      "n": 12,
+      "roots_le_2": 2
+    },
+    {
+      "dL_sq_first": "597.691889",
+      "dL_sq_last_le2": "22.171049",
+      "first_r": "0.262588",
+      "last_r_le2": "1.869034",
+      "n": 13,
+      "roots_le_2": 3
+    },
+    {
+      "dL_sq_first": "774.563779",
+      "dL_sq_last_le2": "25.880960",
+      "first_r": "0.245033",
+      "last_r_le2": "1.741872",
+      "n": 14,
+      "roots_le_2": 3
+    },
+    {
+      "dL_sq_first": "988.079229",
+      "dL_sq_last_le2": "30.133995",
+      "first_r": "0.229681",
+      "last_r_le2": "1.631053",
+      "n": 15,
+      "roots_le_2": 3
+    },
+    {
+      "dL_sq_first": "1242.982446",
+      "dL_sq_last_le2": "34.976033",
+      "first_r": "0.216140",
+      "last_r_le2": "1.533593",
+      "n": 16,
+      "roots_le_2": 3
+    },
+    {
+      "dL_sq_first": "1544.306612",
+      "dL_sq_last_le2": "40.456113",
+      "first_r": "0.204109",
+      "last_r_le2": "1.447199",
+      "n": 17,
+      "roots_le_2": 3
+    },
+    {
+      "dL_sq_first": "1897.373878",
+      "dL_sq_last_le2": "46.626124",
+      "first_r": "0.193348",
+      "last_r_le2": "1.370075",
+      "n": 18,
+      "roots_le_2": 3
+    },
+    {
+      "dL_sq_first": "2307.795366",
+      "dL_sq_last_le2": "53.540614",
+      "first_r": "0.183665",
+      "last_r_le2": "1.300799",
+      "n": 19,
+      "roots_le_2": 3
+    },
+    {
+      "dL_sq_first": "2781.471172",
+      "dL_sq_last_le2": "61.256666",
+      "first_r": "0.174907",
+      "last_r_le2": "1.238225",
+      "n": 20,
+      "roots_le_2": 3
+    }
+  ],
+  "pairs_certified": 23,
+  "title": "Rigorous mo-109906.R1.H3 Derivative Decay Certification on (0, 2] (n=1..20)"
+}

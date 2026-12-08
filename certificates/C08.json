@@ -1,0 +1,166 @@
+{
+  "id": "C08",
+  "rows": [
+    {
+      "arithmetic_mean": 2,
+      "harmonic_mean": 2,
+      "n": 1,
+      "sum_inv_r": "1/2",
+      "sum_inv_r2": "1/4",
+      "sum_r": 2
+    },
+    {
+      "arithmetic_mean": 3,
+      "harmonic_mean": 2,
+      "n": 2,
+      "sum_inv_r": "1/1",
+      "sum_inv_r2": "2/3",
+      "sum_r": 6
+    },
+    {
+      "arithmetic_mean": 4,
+      "harmonic_mean": 2,
+      "n": 3,
+      "sum_inv_r": "3/2",
+      "sum_inv_r2": "5/4",
+      "sum_r": 12
+    },
+    {
+      "arithmetic_mean": 5,
+      "harmonic_mean": 2,
+      "n": 4,
+      "sum_inv_r": "2/1",
+      "sum_inv_r2": "2/1",
+      "sum_r": 20
+    },
+    {
+      "arithmetic_mean": 6,
+      "harmonic_mean": 2,
+      "n": 5,
+      "sum_inv_r": "5/2",
+      "sum_inv_r2": "35/12",
+      "sum_r": 30
+    },
+    {
+      "arithmetic_mean": 7,
+      "harmonic_mean": 2,
+      "n": 6,
+      "sum_inv_r": "3/1",
+      "sum_inv_r2": "4/1",
+      "sum_r": 42
+    },
+    {
+      "arithmetic_mean": 8,
+      "harmonic_mean": 2,
+      "n": 7,
+      "sum_inv_r": "7/2",
+      "sum_inv_r2": "21/4",
+      "sum_r": 56
+    },
+    {
+      "arithmetic_mean": 9,
+      "harmonic_mean": 2,
+      "n": 8,
+      "sum_inv_r": "4/1",
+      "sum_inv_r2": "20/3",
+      "sum_r": 72
+    },
+    {
+      "arithmetic_mean": 10,
+      "harmonic_mean": 2,
+      "n": 9,
+      "sum_inv_r": "9/2",
+      "sum_inv_r2": "33/4",
+      "sum_r": 90
+    },
+    {
+      "arithmetic_mean": 11,
+      "harmonic_mean": 2,
+      "n": 10,
+      "sum_inv_r": "5/1",
+      "sum_inv_r2": "10/1",
+      "sum_r": 110
+    },
+    {
+      "arithmetic_mean": 12,
+      "harmonic_mean": 2,
+      "n": 11,
+      "sum_inv_r": "11/2",
+      "sum_inv_r2": "143/12",
+      "sum_r": 132
+    },
+    {
+      "arithmetic_mean": 13,
+      "harmonic_mean": 2,
+      "n": 12,
+      "sum_inv_r": "6/1",
+      "sum_inv_r2": "14/1",
+      "sum_r": 156
+    },
+    {
+      "arithmetic_mean": 14,
+      "harmonic_mean": 2,
+      "n": 13,
+      "sum_inv_r": "13/2",
+      "sum_inv_r2": "65/4",
+      "sum_r": 182
+    },
+    {
+      "arithmetic_mean": 15,
+      "harmonic_mean": 2,
+      "n": 14,
+      "sum_inv_r": "7/1",
+      "sum_inv_r2": "56/3",
+      "sum_r": 210
+    },
+    {
+      "arithmetic_mean": 16,
+      "harmonic_mean": 2,
+      "n": 15,
+      "sum_inv_r": "15/2",
+      "sum_inv_r2": "85/4",
+      "sum_r": 240
+    },
+    {
+      "arithmetic_mean": 17,
+      "harmonic_mean": 2,
+      "n": 16,
+      "sum_inv_r": "8/1",
+      "sum_inv_r2": "24/1",
+      "sum_r": 272
+    },
+    {
+      "arithmetic_mean": 18,
+      "harmonic_mean": 2,
+      "n": 17,
+      "sum_inv_r": "17/2",
+      "sum_inv_r2": "323/12",
+      "sum_r": 306
+    },
+    {
+      "arithmetic_mean": 19,
+      "harmonic_mean": 2,
+      "n": 18,
+      "sum_inv_r": "9/1",
+      "sum_inv_r2": "30/1",
+      "sum_r": 342
+    },
+    {
+      "arithmetic_mean": 20,
+      "harmonic_mean": 2,
+      "n": 19,
+      "sum_inv_r": "19/2",
+      "sum_inv_r2": "133/4",
+      "sum_r": 380
+    },
+    {
+      "arithmetic_mean": 21,
+      "harmonic_mean": 2,
+      "n": 20,
+      "sum_inv_r": "10/1",
+      "sum_inv_r2": "110/3",
+      "sum_r": 420
+    }
+  ],
+  "title": "Exact Vieta Spectral Sum Laws & Universal Harmonic Mean HM=2 (n=1..20)"
+}

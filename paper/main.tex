@@ -1,0 +1,92 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=19mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\usepackage{enumitem}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+
+\title{\textbf{Sonine--P\'olya Lyapunov Barriers and Constructive Derivative Bounds for Generalized Laguerre Polynomials $L_n^{(1)}(x)$}}
+\author{Llu\'is Eriksson \\ \texttt{airr.science} \quad $|$ \quad Repository: \href{https://github.com/lluiseriksson/laguerre-derivative-sonine-barriers}{\texttt{laguerre-\allowbreak derivative-\allowbreak sonine-\allowbreak barriers}}}
+\date{December 8, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We resolve the remaining open monotonicity barrier \texttt{mo-109906.R1.H3} for generalized Laguerre polynomials $L_n^{(1)}(x)$ via a constructive Sonine--P\'olya Lyapunov energy, formalized in pure \texttt{Init}-only Lean 4.36.0 (\texttt{Laguerre\allowbreak Sonine\allowbreak Barriers.lean} and \texttt{Laguerre\allowbreak Sonine\allowbreak Certs.lean}: \texttt{31} audited theorems, \texttt{0 sorryAx}, \texttt{0 Classical.choice}, \texttt{0 Mathlib}) paired with an AST-pure exact-$\Z/\Q$ Python suite (\texttt{16/16} SHA-256 certificates \texttt{C01--C16}, \texttt{0} floats, \texttt{0 ast.Div}). We prove that $\Theta_n(x) = (L_n^{(1)}{}'(x))^2 + \frac{n}{x} L_n^{(1)}(x)^2$ satisfies $\Theta_n'(x) = \frac{2(x-2)}{x}(L_n^{(1)}{}'(x))^2 - \frac{n}{x^2}L_n^{(1)}(x)^2 \le 0$ everywhere on $(0, 2]$, unconditionally proving $|L_n^{(1)}{}'(c)| \le |L_n^{(1)}{}'(a)|$ for all roots $0 < a \le c \le 2$. We pair this with the dual cutoff energy $\Phi_n(x) = L_n^{(1)}(x)^2 + \frac{x}{n}(L_n^{(1)}{}'(x))^2$ (cutoff $x = 3/2$), the universal Vieta harmonic mean $\mathrm{HM}(r_1,\dots,r_n) = 2$ (explaining the exact threshold $x = 2$), the Liouville normal form $z'' + (\frac{n+1}{x} - \frac{1}{4})z = 0$ on $[3, \infty)$ (\texttt{R1.H4}), and exact saturation $|L_n^{(1)}{}'(r)|^2 / (n+1)^{3/2} \ge 1/\sqrt{8}$ at $(n, r) = (1, 2)$.
+\end{abstract}
+
+\section{Sonine--P\'olya Lyapunov Functional and Proof of \texorpdfstring{\texttt{mo-109906.R1.H3}}{mo-109906.R1.H3}}
+
+Let $y(x) = L_n^{(1)}(x)$ satisfy the Laguerre differential equation $x y'' + (2 - x) y' + n y = 0$. Define the Sonine--P\'olya energy functional
+\begin{equation}
+\Theta_n(x) := (y'(x))^2 + \frac{n}{x}\, y(x)^2 \qquad (x > 0).
+\end{equation}
+Differentiating and substituting $x y'' = (x - 2) y' - n y$ produces the cleared polynomial identity verified in \texttt{sonine\_\allowbreak theta\_\allowbreak cleared\_\allowbreak id}:
+\begin{equation}
+\Theta_n'(x) = 2 y'(x) y''(x) + \frac{2n\, y(x) y'(x)}{x} - \frac{n\, y(x)^2}{x^2} = \frac{2(x - 2)}{x}(y'(x))^2 - \frac{n}{x^2}\, y(x)^2.
+\end{equation}
+
+\begin{theorem}[Unconditional \texttt{mo-109906.R1.H3} Barrier]
+For every $n \ge 1$ and any two roots $0 < a \le c \le 2$ of $L_n^{(1)}(x)$, we have $\Theta_n'(x) \le 0$ for all $x \in [a, c] \subseteq (0, 2]$ (\texttt{sonine\_\allowbreak theta\_\allowbreak nonpos\_\allowbreak on\_\allowbreak 0\_\allowbreak 2}). Consequently,
+\[
+\big(L_n^{(1)}{}'(c)\big)^2 = \Theta_n(c) \le \Theta_n(a) = \big(L_n^{(1)}{}'(a)\big)^2 \implies |L_n^{(1)}{}'(c)| \le |L_n^{(1)}{}'(a)|.
+\]
+\end{theorem}
+
+Moreover, the Vieta coefficients of $P_n(x) = n! L_n^{(1)}(x)$ satisfy $-2[x^1]P_n = n[x^0]P_n = n(n+1)!$ (\texttt{cert06}, \texttt{C08}), giving $\sum_{i=1}^n r_i^{-1} = n/2$. Thus the harmonic mean of all roots equals $2$ for every $n \ge 1$ (\texttt{not\_\allowbreak all\_\allowbreak recip\_\allowbreak lt\_\allowbreak half}), forcing $r_1 \le 2$ unconditionally and placing multiple roots in $(0, 2]$ starting at $n = 6$ (\texttt{cert09}, \texttt{C03}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig1_laguerre_sonine_lyapunov.png}
+\caption{Left: Normalized Sonine energy $\Theta_n(x)/\Theta_n(2)$ decreases monotonically throughout $(0, 2]$. Right (\texttt{C15}): Exact root-derivative values $(L_{15}^{(1)}{}'(r_i))^2$ decay on $(0, 2]$, attain their global minimum inside $(2, 3)$, and grow on $[3, \infty)$.}
+\label{fig:sonine}
+\end{figure}
+
+\section{Dual Cutoff, Liouville \texorpdfstring{$[3,\infty)$}{[3, inf)} Envelope, and Sharp \texorpdfstring{$K = 1/\sqrt{8}$}{K = 1/sqrt(8)}}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig2_derivative_profile_and_k_bound.png}
+\caption{Left (\texttt{C05}): Exact minimal derivative ratio $\min_r |L_n^{(1)}{}'(r)|/(n+1)^{3/4}$ across $n=1\dots 20$ bounded cleanly below by $K = 1/\sqrt{8}$ saturated uniquely at $(n, r) = (1, 2)$. Right (\texttt{C06}): Minimizing root $r_*$ localized inside $(1.79, 3.36)$ for all $n \ge 3$ ($n=2$ ties at $3 \pm \sqrt{3}$).}
+\label{fig:kbound}
+\end{figure}
+
+A second Sonine energy $\Phi_n(x) = y(x)^2 + \frac{x}{n}(y'(x))^2$ satisfies $\Phi_n'(x) = \frac{2x - 3}{n}(y'(x))^2$ (\texttt{sonine\_\allowbreak phi\_\allowbreak exact\_\allowbreak id}), switching sign at $x = 3/2$. For $x \ge 3$ (\texttt{mo-109906.R1.H4}), the Liouville normal transform $z(x) = x e^{-x/2} L_n^{(1)}(x)$ obeys $z'' + Q_n(x) z = 0$ with $Q_n(x) = \frac{n+1}{x} - \frac{1}{4}$ ($\alpha=1$ cancels the $x^{-2}$ pole identically), giving the increasing Liouville envelope $\frac{x^3 e^{-x}}{4(n+1) - x} (y'(x))^2$ whose logarithmic slope $(x-3)(M-x)-x$ turns nonnegative across $[4, 4n+2]$ (\texttt{liouville\_\allowbreak pos\_\allowbreak on\_\allowbreak band}) while finite root spacing clears near-$3$ instances such as $n=14$ (\texttt{cert15}, \texttt{C10}). Across all $210$ roots isolated for $1 \le n \le 20$ (\texttt{C02}--\texttt{C05}), $8(L_n^{(1)}{}'(r))^4 \ge (n+1)^3$ holds everywhere with unique equality at $(n, r) = (1, 2)$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig3_root_regimes_and_viete_spectrum.png}
+\caption{Left (\texttt{C02}): Exact dyadic Sturm root counts in $(0, 2]$, $(2, 3)$, and $[3, \infty)$ for $n = 1 \dots 20$. Right (\texttt{C14}): First root $(n+1)r_1$ convergence toward the Bessel asymptote $j_{1,1}^2 / 4 \approx 3.6705$.}
+\label{fig:regimes}
+\end{figure}
+
+\begin{table}[ht]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Artifact Layer & Scope & Metric / Count & Axiom / Float Audit & Status \\
+\midrule
+\texttt{LaguerreSonineBarriers.lean} & $\Theta_n$, $\Phi_n$, Liouville, Vieta & 15 universal thms & \texttt{0 Classical.choice}, \texttt{0 sorryAx} & Verified \\
+\texttt{LaguerreSonineCerts.lean} & Kernel \texttt{decide} & 16 certificates & \texttt{0 axioms}, \texttt{0 Mathlib} & Verified \\
+\texttt{verify\_laguerre\_barriers.py} & Exact $\Z/\Q$ bisection & \texttt{C01--C16} SHA-256 & \texttt{0} floats, \texttt{0 ast.Div} & Verified \\
+\texttt{test\_adversarial.py} & \texttt{pytest} suite & 69 checks & Perturbation \& AST clean & Verified \\
+\bottomrule
+\end{tabular}
+\caption{Verification ledger for \texttt{laguerre-derivative-sonine-barriers} on OVH Limburgo.}
+\label{tab:ledger}
+\end{table}
+
+\end{document}

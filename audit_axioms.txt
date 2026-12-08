@@ -1,0 +1,31 @@
+'LaguerreSonineBarriers.sonine_theta_slope_id' depends on axioms: [propext, Quot.sound]
+'LaguerreSonineBarriers.sonine_theta_cleared_id' depends on axioms: [propext, Quot.sound]
+'LaguerreSonineBarriers.sonine_theta_nonpos_on_0_2' depends on axioms: [propext, Quot.sound]
+'LaguerreSonineBarriers.sq_le_sq_abs_le' depends on axioms: [propext, Quot.sound]
+'LaguerreSonineBarriers.sonine_phi_exact_id' depends on axioms: [propext, Quot.sound]
+'LaguerreSonineBarriers.sonine_phi_nonpos_le_3half' depends on axioms: [propext, Quot.sound]
+'LaguerreSonineBarriers.sonine_phi_nonneg_ge_3half' depends on axioms: [propext, Quot.sound]
+'LaguerreSonineBarriers.liouville_log_deriv_factor' depends on axioms: [propext, Quot.sound]
+'LaguerreSonineBarriers.liouville_pos_on_band' depends on axioms: [propext, Quot.sound]
+'LaguerreSonineBarriers.sum_double_lt_of_all_lt' depends on axioms: [propext, Quot.sound]
+'LaguerreSonineBarriers.not_all_recip_lt_half' depends on axioms: [propext, Quot.sound]
+'LaguerreSonineBarriers.max_root_sum_exceeds_3n' depends on axioms: [propext, Quot.sound]
+'LaguerreSonineBarriers.n1_saturation_constant' depends on axioms: [propext, Quot.sound]
+'LaguerreSonineBarriers.p1_root_and_deriv_at_2' does not depend on any axioms
+'LaguerreSonineBarriers.k_bound_sharp_at_n1' depends on axioms: [propext, Quot.sound]
+'LaguerreSonineCerts.cert01_ode_exact_n1_to_4' does not depend on any axioms
+'LaguerreSonineCerts.cert02_ode_exact_n5_to_8' does not depend on any axioms
+'LaguerreSonineCerts.cert03_deriv_eq_neg_laguerre2' depends on axioms: [propext]
+'LaguerreSonineCerts.cert04_constant_term_factorial' does not depend on any axioms
+'LaguerreSonineCerts.cert05_vieta_root_sum_exact' depends on axioms: [propext]
+'LaguerreSonineCerts.cert06_harmonic_mean_two_coeff_law' depends on axioms: [propext]
+'LaguerreSonineCerts.cert07_second_reciprocal_moment' depends on axioms: [propext]
+'LaguerreSonineCerts.cert08_n2_root_brackets' depends on axioms: [propext]
+'LaguerreSonineCerts.cert09_n6_two_roots_in_0_2' depends on axioms: [propext]
+'LaguerreSonineCerts.cert10_n6_sonine_theta_drop' depends on axioms: [propext]
+'LaguerreSonineCerts.cert11_n3_two_roots_ge_3' depends on axioms: [propext]
+'LaguerreSonineCerts.cert12_phi_slope_cutoff_signs' does not depend on any axioms
+'LaguerreSonineCerts.cert13_turan_inequality_grid' does not depend on any axioms
+'LaguerreSonineCerts.cert14_liouville_band_4_to_4n2' does not depend on any axioms
+'LaguerreSonineCerts.cert15_n14_adversarial_near3_jump' does not depend on any axioms
+'LaguerreSonineCerts.cert16_mo109906_summary' does not depend on any axioms
